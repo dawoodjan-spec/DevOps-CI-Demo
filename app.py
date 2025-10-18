@@ -2,6 +2,8 @@
 tasks = []
 
 def show_menu():
+    print("Hello CI from feature-update branch!")
+    print("\n----Added new feature------")
     print("\n--- Simple To-Do App ---")
     print("1. Add Task")
     print("2. View Tasks")
